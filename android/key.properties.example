@@ -1,0 +1,11 @@
+# Copy this file to android/key.properties and fill in your values.
+# key.properties is ignored by Git (see android/.gitignore). Never commit it.
+#
+# storeFile must be an absolute path outside the repository and outside
+# OneDrive, for example C:\Users\<you>\NokkamKeys\nokkam-release.jks.
+# Create the key with the commands in README.md, section "Release signing".
+
+storePassword=REPLACE_WITH_STORE_PASSWORD
+keyPassword=REPLACE_WITH_KEY_PASSWORD
+keyAlias=nokkam
+storeFile=C:\\Users\\REPLACE_WITH_USER\\NokkamKeys\\nokkam-release.jks
